@@ -1,0 +1,27 @@
+{
+  "name": "lesson1-intro",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "live-server public",
+    "babel": "npx babel src/index.js --out-file=public/script/app.js --watch"
+  },
+  "keywords": [
+    "React JS",
+    "Tutorial"
+  ],
+  "author": "Emilya T",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5"
+  }
+}
